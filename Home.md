@@ -1,1 +1,1 @@
-This is a Wiki page. =D
+This is a Wiki page. Hello world. =D
